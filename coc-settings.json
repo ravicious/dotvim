@@ -23,9 +23,21 @@
   "tsserver.useLocalTsdk": true,
   "tsserver.tsdk": "./node_modules/typescript/lib",
   "languageserver": {
+    "swift": {
+      "command": "sourcekit-lsp",
+      "filetypes": [
+        "swift"
+      ],
+      "rootPatterns": [
+        "Package.swift",
+        "buildServer.json"
+      ]
+    },
     "golangci-lint-languageserver": {
       "command": "golangci-lint-langserver",
-      "filetypes": ["go"],
+      "filetypes": [
+        "go"
+      ],
       "initializationOptions": {
         "command": [
           "golangci-lint",
@@ -43,7 +55,9 @@
     }
   },
   "oxc.oxfmt.enable": true,
-  "oxc.oxlint.codeActionsOnSave": ["source.fixAll.oxc"],
+  "oxc.oxlint.codeActionsOnSave": [
+    "source.fixAll.oxc"
+  ],
   "javascript.format.enable": false,
   "typescript.format.enable": false,
   "prettier.enable": false,
