@@ -112,7 +112,7 @@ augroup END
 
 " Colorscheme and GUI
 set bg=light
-if exists("g:gui_vimr")
+if exists("g:gui_vimr") || exists("g:neovide")
   colorscheme alabaster
 else
   colorscheme alabaster-256
@@ -352,3 +352,24 @@ syn match UrlNoSpell '\w\+:\/\/[^[:space:]]\+' contains=@NoSpell
 " Also will not count numbers that are part of this
 " Recognizes the following as correct:
 syn match AcronymNoSpell '\<\(\u\|\d\)\{3,}s\?\>' contains=@NoSpell
+
+if exists("g:neovide")
+  set guifont=TX-02\ SemiCondensed:h15
+endif
+let g:neovide_scroll_animation_length = 0
+let g:neovide_position_animation_length = 0
+let g:neovide_cursor_animation_length = 0
+let g:neovide_cursor_short_animation_length = 0
+let g:neovide_cursor_trail_size = 0
+let g:neovide_cursor_animate_in_insert_mode = v:false
+let g:neovide_cursor_animate_command_line = v:false
+let g:neovide_hide_mouse_when_typing = v:true
+let g:neovide_scale_factor=1.0
+function! ChangeScaleFactor(delta)
+  if a:delta == 1 || a:delta == 0
+    let g:neovide_scale_factor = 1.0
+  else
+    let g:neovide_scale_factor = g:neovide_scale_factor * a:delta
+  endif
+endfunction
+command! -nargs=1 ChangeScaleFactor call ChangeScaleFactor(<args>)
