@@ -2,7 +2,8 @@
 let mapleader = "\<Space>"
 
 "Change the default mappings of fzf.vim
-nmap <c-f> :FZF<CR>
+nmap <c-f> :GFiles<CR>
+nmap <c-s-f> :GFiles?<CR>
 
 "Make <c-l> clear the highlight as well as redraw
 nnoremap <C-L> :nohls<CR><C-L>
