@@ -165,6 +165,9 @@ let g:airline#extensions#coc#enabled = 0
 " coc-prettier
 command! -nargs=0 Prettier :CocCommand prettier.formatFile
 
+" coc-go
+" autocmd BufWritePre *.go :silent call CocAction('runCommand', 'editor.action.organizeImport')
+
 " vim-go
 let g:go_code_completion_enabled = 0
 let g:go_fmt_autosave = 0
