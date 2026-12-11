@@ -45,6 +45,7 @@
     }
   },
   "oxc.oxfmt.enable": true,
+  "oxc.oxlint.codeActionsOnSave": ["source.fixAll.oxc"],
   "javascript.format.enable": false,
   "typescript.format.enable": false,
   "prettier.enable": false
