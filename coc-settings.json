@@ -16,7 +16,7 @@
   "coc.source.around.firstMatch": false,
   "coc.source.buffer.firstMatch": false,
   "go.goplsEnv": {
-    "GOFLAGS": "-tags=vnetdaemon"
+    "GOFLAGS": "-tags=vnetdaemon,piv"
   },
   "go.goplsPath": "~/go/bin/gopls",
   "suggest.noselect": true,
