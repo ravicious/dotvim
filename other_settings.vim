@@ -142,6 +142,9 @@ let g:highlightedyank_highlight_duration = 500
 " Edit crontab in place
 autocmd filetype crontab setlocal nobackup nowritebackup
 
+" Disable spell check in quickfix and location-list windows
+autocmd FileType list setlocal nospell
+
 " Show filename in title in GUIs.
 set title
 
