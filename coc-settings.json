@@ -46,5 +46,8 @@
   "oxc.oxlint.codeActionsOnSave": ["source.fixAll.oxc"],
   "javascript.format.enable": false,
   "typescript.format.enable": false,
-  "prettier.enable": false
+  "prettier.enable": false,
+  "json.schemaDownload.trustedDomains": {
+    "https://raw.githubusercontent.com": true
+  }
 }
