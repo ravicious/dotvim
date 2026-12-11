@@ -1,3 +1,38 @@
+" Turn off roman/golden-ratio
+" let g:golden_ratio_autocommand = 0
+" At guifont=TX-02 SemiCondensed:h15 and a 1800x1119 screen, this ratio makes
+" the second vertical a bit over 80 columns wide.
+let g:golden_ratio_ratio = 1.7
+
+" Focused window gets a comfortable editing size, stealing space from its
+" neighbours but never making them unreadable. Replaces golden-ratio.
+" set noequalalways
+" set winwidth=100
+" set winminwidth=80
+" set winheight=25
+" set winminheight=18
+" function! s:AutoWinSize() abort
+"   let &winminwidth = 80
+"   let &winminheight = 18
+"   let &winwidth = float2nr(&columns * 0.55)
+"   let &winheight = float2nr(&lines * 0.6)
+" endfunction
+" function! s:AutoWinSize() abort
+"   " Floors down first, so raising the targets can never violate the invariant
+"   set winminwidth=1
+"   set winminheight=1
+"   let &winwidth      = float2nr(&columns * 0.55)
+"   let &winheight     = float2nr(&lines * 0.6)
+"   let &winminwidth   = min([80, &winwidth])
+"   let &winminheight  = min([18, &winheight])
+" endfunction
+
+" set noequalalways
+" augroup AutoWinSize
+"   autocmd!
+"   autocmd VimEnter,VimResized * call s:AutoWinSize()
+" augroup END
+
 " Open diff in a vertical split
 set diffopt+=vertical
 
