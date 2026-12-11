@@ -373,3 +373,13 @@ function! ChangeScaleFactor(delta)
   endif
 endfunction
 command! -nargs=1 ChangeScaleFactor call ChangeScaleFactor(<args>)
+
+" llama.vim
+let g:llama_config = { 'show_info': 0 }
+let g:llama_config.auto_fim = 0
+let g:llama_config.keymap_fim_trigger     = "<C-F>"
+let g:llama_config.keymap_fim_accept_word = "<C-B>"
+let g:llama_config.keymap_fim_accept_full = "<C-Tab>"
+let g:llama_config.keymap_fim_accept_line = "<C-S-Tab>"
+
+nnoremap <leader>llf :LlamaToggleAutoFim<CR>

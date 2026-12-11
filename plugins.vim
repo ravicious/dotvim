@@ -42,3 +42,4 @@ NeoBundle 'sindrets/winshift.nvim', { 'rev' : 'main' }
 NeoBundle 'nvim-treesitter/nvim-treesitter'
 NeoBundle 'nvim-treesitter/nvim-treesitter-textobjects'
 NeoBundle 'avm99963/vim-jjdescription'
+NeoBundle 'ggml-org/llama.vim'
