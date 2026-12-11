@@ -144,3 +144,10 @@ endfunction
 nmap <leader>rn <Plug>(coc-rename)
 
 nnoremap <C-W>m <Cmd>WinShift<CR>
+
+" coc-git
+" navigate chunks of current buffer
+nmap [g <Plug>(coc-git-prevchunk)
+nmap ]g <Plug>(coc-git-nextchunk)
+" show blame details for the current line
+nmap gb <Plug>(coc-git-showblamedoc)
