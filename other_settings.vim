@@ -114,6 +114,8 @@ augroup END
 set bg=light
 if exists("g:gui_vimr") || exists("g:neovide")
   colorscheme alabaster
+elseif $TERM_PROGRAM ==# 'Teleport_Connect'
+  colorscheme blue
 else
   colorscheme alabaster-256
 endif
